@@ -74,6 +74,10 @@ A binary classification project that predicts whether NFL players will be drafte
 
 ---
 
+### 📚 [Dart Learning Journey](https://github.com/nour1114/Dart-programming-practice-project)
+
+A consolidated archive of Dart fundamentals and OOP practice exercises, organized by topic and learning progression. Original exercise repositories are preserved and linked in the README.
+
 ## 📊 GitHub Statistics
 
 <p align="center">

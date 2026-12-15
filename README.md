@@ -1,59 +1,60 @@
 # Hi, I'm Nour Elsayed 👋
 
-### Software Engineering Student @ SAMS | Competitive Programmer | AI & Software Development
+### Software Engineering Student @ SAMS | Competitive Programming | AI & Software Development
 
 I'm a third-year Software Engineering student interested in building practical software solutions, solving problems, and exploring AI.
 
-- 🎓 Studying Software Engineering at SAMS.
+- 🎓 Software Engineering student at SAMS.
 - 💻 Interested in Software Development, Data Structures & Algorithms, and Competitive Programming.
-- 🤖 Exploring AI/ML, RAG systems, and intelligent applications.
+- 🤖 Exploring AI/ML, Retrieval-Augmented Generation (RAG), and intelligent applications.
 - 🏆 Selected for Google Build with AI: Masr Edition.
-- 🚀 Always learning, building, and turning ideas into projects.
+- 🚀 Learning by building, experimenting, and collaborating.
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Programming Languages**
+**Languages**
 
-
-
-\
-
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
 **Frameworks & Tools**
 
-
-
-
-\
-
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
 **AI & Machine Learning**
 
-
-\
-
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5B46A8?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🤖 Divolver
+### 🤖 Divolver | AI-Powered Heart Failure Assistant
 
-An AI-powered heart failure assistant built around Retrieval-Augmented Generation (RAG), semantic search, and reranking.
+A RAG-based assistant that retrieves and ranks evidence from trusted heart-failure guidelines to support information discovery.
 
-### 🏛️ Findora | GEM Hackathon 2026
+- Semantic retrieval with embeddings and ChromaDB.
+- Reranking with a cross-encoder model.
+- Evaluation: MRR 0.79 and 93.3% Top-5 retrieval.
+
+### 🏛️ [Findora | GEM Hackathon 2026](https://github.com/nour1114/Findora-GEM-Hackathon-2026)
 
 A team project developed during the Grand Egyptian Museum Hackathon. Our team reached the Top 30 among 770 participating teams.
 
-[View Repository](https://github.com/nour1114/Findora-GEM-Hackathon-2026)
-
-### 🎓 UniCore | Student Management System
+### 🎓 [UniCore | Student Management System](https://github.com/nour1114/UniCore-Student-Management-System)
 
 A university-focused student management system designed to bring essential academic services into one platform.
-
-[View Repository](https://github.com/nour1114/UniCore-Student-Management-System)
 
 ### 🏈 NFL Draft Prediction
 
@@ -63,14 +64,14 @@ A machine learning project using CatBoost for NFL draft prediction.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=nour1114&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=nour1114\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nour1114&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=nour1114\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nour1114&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Nour's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nour1114&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=nour1114&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=nour1114\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=nour1114&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
 
 ---
 
@@ -79,7 +80,7 @@ A machine learning project using CatBoost for NFL draft prediction.
 - Google Build with AI: Masr Edition.
 - AWS Academy Graduate – Cloud Foundations.
 - UTokyo Global Career Initiative 2026.
-- ECPC 2026 Participant.
+- ECPC 2026.
 - ICPC Community SAMS – Head of Marketing.
 - GEM Hackathon 2026 – Top 30 Teams.
 
@@ -87,10 +88,20 @@ A machine learning project using CatBoost for NFL draft prediction.
 
 ## 🤝 Connect With Me
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/nourelsali/](https://www.linkedin.com/in/nourelsali/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/nour1114](https://github.com/nour1114)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://codeforces.com/profile/Nour_Elsayed2006](https://codeforces.com/profile/Nour_Elsayed2006)">     \<img src="[https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white](https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge\&logo=codeforces\&logoColor=white)" />   \</a> \</p>
+<p align="left">
+  <a href="https://www.linkedin.com/in/nourelsali/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/nour1114">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://codeforces.com/profile/Nour_Elsayed2006">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces" />
+  </a>
+</p>
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Building, learning, and improving one commit at a time."\</i>
-\</p>
+<p align="center">
+  <i>"Building, learning, and improving one commit at a time."</i>
+</p>

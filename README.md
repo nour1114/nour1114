@@ -60,6 +60,14 @@ A team project developed during the Grand Egyptian Museum Hackathon. Our team re
 
 A university-focused student management system designed to bring essential academic services into one platform.
 
+### ❤️ [Heart Assistant | Arabic UI Concept](https://github.com/nour1114/heart-assistant)
+
+An Arabic, right-to-left front-end concept for a heart-rate monitoring experience, built with HTML, CSS, and vanilla JavaScript. The repository is currently a static prototype, not a connected medical or AI system.
+
+### ☁️ [SCM-4315 | Cloud Allocation & Compute Credits](https://github.com/nour1114/-SCM-4315)
+
+A distributed systems assignment featuring FastAPI, gRPC, SOAP, WebSockets, JWT authentication, Docker, Kubernetes, and automated tests.
+
 ### 🏈 [NFL Draft Prediction using CatBoost](https://github.com/nour1114/NFL-Draft-Prediction-using-CatBoost)
 
 A binary classification project that predicts whether NFL players will be drafted using combine statistics, feature engineering, CatBoost, and Stratified K-Fold cross-validation. Achieved a reported final ROC-AUC of 0.944.

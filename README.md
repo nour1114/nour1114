@@ -73,6 +73,14 @@ A machine learning project using CatBoost for NFL draft prediction.
   <img src="https://streak-stats.demolab.com?user=nour1114&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nour1114/nour1114/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nour1114/nour1114/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/nour1114/nour1114/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
 ---
 
 ## 🏆 Achievements & Activities

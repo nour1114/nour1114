@@ -48,6 +48,10 @@ A RAG-based assistant that retrieves and ranks evidence from trusted heart-failu
 - Reranking with a cross-encoder model.
 - Evaluation: MRR 0.79 and 93.3% Top-5 retrieval.
 
+### 🧠 [AI Hackathon | Embeddings Pipeline](https://github.com/nour1114/AI-Hackathon)
+
+An embedding-generation and validation pipeline for document chunks, built as part of an AI hackathon project.
+
 ### 🏛️ [Findora | GEM Hackathon 2026](https://github.com/nour1114/Findora-GEM-Hackathon-2026)
 
 A team project developed during the Grand Egyptian Museum Hackathon. Our team reached the Top 30 among 770 participating teams.
@@ -56,9 +60,9 @@ A team project developed during the Grand Egyptian Museum Hackathon. Our team re
 
 A university-focused student management system designed to bring essential academic services into one platform.
 
-### 🏈 NFL Draft Prediction
+### 🏈 [NFL Draft Prediction using CatBoost](https://github.com/nour1114/NFL-Draft-Prediction-using-CatBoost)
 
-A machine learning project using CatBoost for NFL draft prediction.
+A binary classification project that predicts whether NFL players will be drafted using combine statistics, feature engineering, CatBoost, and Stratified K-Fold cross-validation. Achieved a reported final ROC-AUC of 0.944.
 
 ---
 
